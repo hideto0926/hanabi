@@ -42,6 +42,12 @@ a:hover { text-decoration: underline; }
 /* ---- 見出し（アプリと同じ明朝） ---- */
 h1, h2, h3, .num { font-family: var(--mincho); font-weight: 600; letter-spacing: 0.04em; }
 
+/* ---- 背景の花火（three.js / assets/fireworks.js）---- */
+#bg-fireworks {
+  position: fixed; inset: 0; width: 100%; height: 100%;
+  z-index: -1; pointer-events: none;
+}
+
 /* ---- ヘッダ ---- */
 .site-head {
   display: flex; align-items: baseline; gap: 12px;
